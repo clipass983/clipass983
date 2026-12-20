@@ -1,3 +1,5 @@
+<p align="center"><img src="clip.gif" alt="clipasu" width="560"></p>
+
 # clipasu
 
 Making small things. Mostly tools, sometimes libraries.
